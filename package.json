@@ -1,0 +1,21 @@
+{
+  "name": "e5_m6-gestor-tareas-consola",
+  "version": "1.0.0",
+  "description": "Gestor de tareas en consola",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "gestor",
+    "tareas",
+    "consola"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "yargs": "^16.2.0"
+  }
+}
